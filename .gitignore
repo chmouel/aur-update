@@ -1,1 +1,7 @@
 ***/*gz
+
+# makepkg build trees and artifacts
+aur/*/src/
+aur/*/pkg/
+aur/*/*.pkg.tar.*
+aur/*/*.tar.gz
