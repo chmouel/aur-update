@@ -33,6 +33,14 @@
     "enabled": true
   },
   {
+    "name": "rex-rune-bin",
+    "path": "aur/rex-rune-bin",
+    "method": "github_release",
+    "github_project": "shuv1337/rex-rune",
+    "version_strip_prefixes": ["v"],
+    "enabled": true
+  },
+  {
     "name": "tkn-pac",
     "path": "aur/tkn-pac",
     "method": "github_release",
